@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.cursorrules
+.vincent
+
+# Project specific: generated media & documents
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.avi
+*.mp4
+*.pdf
+*.docx
+*.pptx
+*.txt
+
+# Exception for dependencies
+!requirements.txt
+
+# Project specific: local/test scripts
+generate_figure_*.py
+test_image.py
+visual.py
+razrivi.py
+
+# Project specific: auto-generated data directories
+video/
+output/
+saved_frames/
+contours/
+images/
+debug/
