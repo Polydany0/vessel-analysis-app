@@ -102,8 +102,8 @@ Unicode-путей при чтении изображений, что позво
 ### 1. Клонирование репозитория
 
 ``` bash
-git clone https://github.com/Polydany0/Digital-Image-Processing.git
-cd Digital-Image-Processing
+git clone https://github.com/Polydany0/vessel-analysis-app.git
+cd vessel-analysis-app
 ```
 
 ### 2. Установка зависимостей
